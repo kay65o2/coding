@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Sign in</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h2>sign-in form</h2>
+        <form id="signinform">
+            <div class="row">
+                <label for="username">Username</label>
+                <br>
+                <input type="text" id="password" required placeholder="enter username">
+            </div>
+
+
+
+            <div class="row">
+                <label for="password">Password</label>
+                <br>
+                <input type="password" id="password" required placeholder="enter password">
+                <span class="toggle" onclick="togglePassword()">
+                </span>
+            </div>
+
+            <div class="row">
+                <button type="submit">SIGN IN</button>
+            </div>
+
+            <div class="link">
+                do u have account ? <span><a href="#">click here</a></span>
+            </div>
+        </form>
+    </div>
+
+
+
+</body>
+
+</html>

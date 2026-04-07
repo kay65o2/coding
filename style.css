@@ -1,0 +1,33 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    background-color: antiquewhite;
+}
+
+.container{
+    width: 350px;
+    margin: 200px auto;
+    background-color: yellow;
+    padding: 25px;
+    border-radius: 8px;
+}
+
+.h2{
+    text-align: center;
+    letter-spacing: 2px;
+}
+
+.row {
+    margin-bottom: 15px;
+    position: relative;
+}
+
+input{
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box;
+}
+
+.toggle {
+    position: absolute;
+    right: 10px;
+}
